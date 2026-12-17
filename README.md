@@ -60,6 +60,7 @@ List of software packages for Nanopore sequencing data analysis, including basec
 
 - [NanoPlot](https://github.com/wdecoster/nanoplot) - [HTML/Python] - [QC plotting tool for Nanopore reads](https://academic.oup.com/bioinformatics/article/39/5/btad311/7160911?login=false)
 - [Cramino](https://github.com/wdecoster/cramino) - [Rust] - A tool for quick quality assessment of cram and bam files, intended for long read sequencing
+- [nanocheck](https://github.com/AlexanderM-M/Nanocheck) - [Python] - Read-only integrity and cross-file consistency checks for Oxford Nanopore sequencing data across POD5, BAM, FASTQ and sample sheets.
 
 ### Alignment
 
